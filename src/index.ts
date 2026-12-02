@@ -80,7 +80,7 @@ interface RehypeAutoAdsOptions {
      *   excludeWithin: (defaults) => [...defaults, "custom-element"]
      * });
      * ```
-     * @default ["aside", "blockquote", "ul", "ol", "li", "table", "pre", "code", "figure"]
+     * @default ["aside", "blockquote", "ul", "ol", "li", "table", "pre", "code", "figure", "form"]
      */
     excludeWithin?: string[] | ((defaults: string[]) => string[]);
 }
@@ -99,7 +99,8 @@ const DEFAULT_EXCLUDE_TAG_NAMES = [
     "table",
     "pre",
     "code",
-    "figure"
+    "figure",
+    "form"
 ] as const satisfies Array<keyof HTMLElementTagNameMap>;
 
 const FIRST_AD_INDEX = 1;

@@ -117,7 +117,7 @@ Default: `Infinity`
 
 Controls which ancestor elements should prevent ad insertion.
 
-Default: `["aside", "blockquote", "ul", "ol", "li", "table", "pre", "code", "figure"]`
+Default: `["aside", "blockquote", "ul", "ol", "li", "table", "pre", "code", "figure", "form"]`
 
 When specifying an array, the default list is replaced entirely.
 
