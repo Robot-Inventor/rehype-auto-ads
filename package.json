@@ -1,6 +1,6 @@
 {
   "name": "rehype-auto-ads",
-  "version": "2.0.12",
+  "version": "2.0.13",
   "description": "rehype.js plugin that automatically inserts Google Adsense (and theoretically any ad service) code",
   "keywords": [
     "markdown",

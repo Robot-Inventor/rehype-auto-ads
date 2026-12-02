@@ -1,5 +1,11 @@
 # rehype-auto-ads
 
+## 2.0.13
+
+### Patch Changes
+
+- [#164](https://github.com/Robot-Inventor/rehype-auto-ads/pull/164) [`8def561`](https://github.com/Robot-Inventor/rehype-auto-ads/commit/8def5612c6c875537c7f8ae6aae196f6da3f2bec) Thanks [@Robot-Inventor](https://github.com/Robot-Inventor)! - fix: exclude `form` elements from ad insertion by default
+
 ## 2.0.12
 
 ### Patch Changes
