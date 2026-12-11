@@ -27,13 +27,13 @@
   },
   "scripts": {
     "build": "tsrs",
-    "version": "npm run build && git add .",
+    "version": "bun run build && git add .",
     "test": "vitest",
     "format": "oxfmt --write .",
     "format:check": "oxfmt --check .",
     "lint": "oxlint --type-check src",
-    "ci:version": "changeset version && npm run version",
-    "ci:publish": "npm run build && changeset publish"
+    "ci:version": "changeset version && bun run version",
+    "ci:publish": "bun run build && changeset publish"
   },
   "dependencies": {
     "@types/hast": "^3.0.0",

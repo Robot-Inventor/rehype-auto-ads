@@ -140,26 +140,26 @@ When specifying a function, the current defaults are passed as an argument, allo
 ## Development
 
 ```bash
-npm install
+bun install
 ```
 
 ### Build
 
 ```bash
-npm run build
+bun run build
 ```
 
 ### Format and Lint
 
 ```bash
-npm run format
-npm run lint
+bun run format
+bun run lint
 ```
 
 ### Test
 
 ```bash
-npm run test
+bun run test
 ```
 
 ### Pull Requests
@@ -167,5 +167,5 @@ npm run test
 This repository uses [Changesets](https://github.com/changesets/changesets) to manage versioning and releases. When creating a pull request, please run the Changesets CLI and commit the changeset file.
 
 ```bash
-npx changeset
+bunx changeset
 ```
